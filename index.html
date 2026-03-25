@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="formulários de cadastro e login">
+    <meta name="robot" content="index, follow">
+    <link rel="shortcut icon" href="img/logo.svg" type="image/x-icon">
+    <title>Login e Cadastro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="forms">
+            <div class="form login">
+                <span class="title">Login</span>
+                <form action="#">
+                    <div class="input-field">
+                        <input type="text" placeholder="E-mail" required>
+                        <i class="material-symbols-outlined icon">mail</i>
+                    </div>
+                    <div class="input-field">
+                        <input type="password" class="password" placeholder="Senha" required>
+                        <i class="material-symbols-outlined icon">key</i>
+                        <i class="material-symbols-outlined showHide">visibility</i>
+                    </div>
+                    <div class="checkbox-text">
+                        <div class="checkbox-content">
+                            <input type="checkbox" id="logCheck">
+                            <label for="logCheck" class="text">Lembrar de mim</label>
+                        </div>
+                        <a href="#" class="text">Esqueceu a senha?</a>
+                    </div>
+
+                    <div class="input-field button">
+                        <input type="button" value="Entrar">
+                    </div>
+                </form>
+
+                <div class="login-signup">
+                    <span class="text">Não possui uma conta? <a href="#" class="text signup-link">Crie agora</a></span>
+                </div>
+            </div>
+
+            <div class="form signup">
+                <span class="title">Cadastro</span>
+                <form action="#">
+                    <div class="input-field">
+                        <input type="text" placeholder="Nome" required/>
+                        <i class="material-symbols-outlined">person</i>
+                    </div>
+                    <div class="input-field">
+                        <input type="text" placeholder="E-mail" required/>
+                        <i class="material-symbols-outlined icon">mail</i>
+                    </div>
+                    <div class="input-field">
+                        <input type="password" class="password" placeholder="Criar senha" required/>
+                        <i class="material-symbols-outlined icon">key</i>
+                    </div>
+                    <div class="input-field">
+                        <input type="password" class="password" placeholder="Confirmar senha" required/>
+                        <i class="material-symbols-outlined icon">key</i>
+                        <i class="material-symbols-outlined showHide">visibility</i>
+                    </div>
+                    <div class="checkbox-text">
+                        <div class="checkbox-content">
+                            <input type="checkbox" id="termCon"/>
+                            <label for="termCon" class="text">Eu aceito os termos e condições.</label>
+                        </div>
+                    </div>
+                    <div class="input-field button">
+                        <input type="button" value="Criar conta"/>
+                    </div>
+                </form>
+                <div class="login-signup">
+                    <span class="text">
+                        Já possui uma conta? <a href="#" class="text login-link">Entre</a>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
